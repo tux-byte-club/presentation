@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=1024, height=768, maximum-scale=1.0, user-scalable=no" />
+    
+    <title>Open Source & FOSS</title>
+    
+    <meta name="description" content="A minimal presentation about Open Source Software and FOSS" />
+    <meta name="author" content="Your Name" />
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link href="css/impress-common.css" rel="stylesheet" />
+    <link href="css/impress-demo.css" rel="stylesheet" />
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fafafa;
+            color: #1a1a1a;
+            overflow: hidden;
+        }
+        
+        .step {
+            padding: 60px;
+            text-align: center;
+            width: 800px;
+            height: 600px;
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 2px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        
+        /* Typography */
+        h1 {
+            font-size: 4rem;
+            font-weight: 300;
+            margin: 0 0 2rem 0;
+            letter-spacing: -0.02em;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 400;
+            margin: 0 0 2rem 0;
+            letter-spacing: -0.01em;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            margin: 0 0 1rem 0;
+            color: #333;
+        }
+        
+        p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin: 0 0 1.5rem 0;
+            color: #555;
+        }
+        
+        ul, ol {
+            text-align: left;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        li {
+            margin-bottom: 0.8rem;
+            color: #444;
+        }
+        
+        strong {
+            color: #000;
+        }
+        
+        code {
+            font-family: 'JetBrains Mono', monospace;
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 2px;
+            font-size: 0.9em;
+        }
+        
+        /* Title Slide */
+        #title {
+            background: #000;
+            color: white;
+            border: none;
+        }
+        
+        #title .subtitle {
+            font-size: 1.5rem;
+            font-weight: 300;
+            opacity: 0.8;
+            margin-top: 1rem;
+        }
+        
+        /* Accent Elements */
+        .accent {
+            width: 40px;
+            height: 2px;
+            background: #000;
+            margin: 2rem auto;
+        }
+        
+        .number {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            color: #999;
+        }
+        
+        /* Grid Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 2rem;
+            text-align: left;
+        }
+        
+        .grid-item {
+            padding: 1.5rem;
+            border-left: 2px solid #eee;
+        }
+        
+        /* Special Slides */
+        #benefits {
+            background: #f9f9f9;
+        }
+        
+        #call-to-action {
+            background: #000;
+            color: white;
+        }
+        
+        #call-to-action .accent {
+            background: white;
+        }
+        
+        /* Navigation */
+        .hint {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: #999;
+            background: white;
+            padding: 10px 15px;
+            border: 1px solid #eee;
+            border-radius: 2px;
+        }
+        
+        /* Overview Text */
+        .overview-text {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 6rem;
+            font-weight: 400;
+            color: rgba(0,0,0,0.1);
+            letter-spacing: 0.3em;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            white-space: nowrap;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .step { width: 90vw; height: 70vh; padding: 40px; }
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+
+<body class="impress-not-supported">
+    <div class="fallback-message">
+        <p>Your browser doesn't support impress.js. Please use a modern browser.</p>
+    </div>
+
+    <div id="impress">
+        
+        <!-- 01. Title -->
+        <div id="title" class="step" data-x="0" data-y="0" data-scale="1">
+            <div class="number">01</div>
+            <h1>Open Source</h1>
+            <div class="accent"></div>
+            <p class="subtitle">Free and Open Source Software</p>
+        </div>
+
+        <!-- 02. Definition -->
+        <div class="step" data-x="1200" data-y="0" data-rotate="15">
+            <div class="number">02</div>
+            <h2>What is Open Source?</h2>
+            <div class="accent"></div>
+            <p>Software with publicly available source code that anyone can inspect, modify, and enhance.</p>
+            <ul>
+                <li>Source code is <strong>publicly accessible</strong></li>
+                <li>Can be <strong>modified</strong> by anyone</li>
+                <li><strong>Collaborative</strong> development</li>
+                <li><strong>Community-driven</strong></li>
+            </ul>
+        </div>
+
+        <!-- 03. FOSS -->
+        <div class="step" data-x="2400" data-y="0" data-rotate="30" data-z="-500">
+            <div class="number">03</div>
+            <h2>FOSS</h2>
+            <div class="accent"></div>
+            <p><strong>Free and Open Source Software</strong></p>
+            <p>"Free" refers to <em>freedom</em>, not price</p>
+            <ol>
+                <li>Freedom to <strong>run</strong></li>
+                <li>Freedom to <strong>study</strong></li>
+                <li>Freedom to <strong>redistribute</strong></li>
+                <li>Freedom to <strong>improve</strong></li>
+            </ol>
+        </div>
+
+        <!-- 04. Benefits -->
+        <div id="benefits" class="step" data-x="3600" data-y="0" data-rotate="45" data-z="-1000">
+            <div class="number">04</div>
+            <h2>Benefits</h2>
+            <div class="accent"></div>
+            <div class="grid">
+                <div>
+                    <h3>Transparency</h3>
+                    <p>See exactly what the code does</p>
+                </div>
+                <div>
+                    <h3>Security</h3>
+                    <p>Many eyes make bugs shallow</p>
+                </div>
+                <div>
+                    <h3>Cost</h3>
+                    <p>Often free to use</p>
+                </div>
+                <div>
+                    <h3>Community</h3>
+                    <p>Global collaboration</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 05. Examples -->
+        <div class="step" data-x="4800" data-y="0" data-rotate="60" data-z="-1500">
+            <div class="number">05</div>
+            <h2>Examples</h2>
+            <div class="accent"></div>
+            <div class="grid">
+                <div class="grid-item">
+                    <h3>Operating Systems</h3>
+                    <ul>
+                        <li>Linux</li>
+                        <li>FreeBSD</li>
+                        <li>Android</li>
+                    </ul>
+                </div>
+                <div class="grid-item">
+                    <h3>Development</h3>
+                    <ul>
+                        <li>Git</li>
+                        <li>VS Code</li>
+                        <li>Node.js</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 06. Licenses -->
+        <div class="step" data-x="6000" data-y="0" data-rotate="75" data-z="-2000">
+            <div class="number">06</div>
+            <h2>Licenses</h2>
+            <div class="accent"></div>
+            <div style="text-align: left; max-width: 600px; margin: 0 auto;">
+                <p><code>MIT</code> — Very permissive</p>
+                <p><code>GPL</code> — Strong copyleft</p>
+                <p><code>Apache 2.0</code> — Patent protection</p>
+                <p><code>BSD</code> — Simple and free</p>
+            </div>
+        </div>
+
+        <!-- 07. Contributing -->
+        <div class="step" data-x="7200" data-y="0" data-rotate="90" data-z="-2500">
+            <div class="number">07</div>
+            <h2>How to Contribute</h2>
+            <div class="accent"></div>
+            <div class="grid">
+                <div class="grid-item">
+                    <h3>Code</h3>
+                    <p>Fix bugs, add features</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Documentation</h3>
+                    <p>Write guides, tutorials</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Testing</h3>
+                    <p>Report bugs, test features</p>
+                </div>
+                <div class="grid-item">
+                    <h3>Design</h3>
+                    <p>UI/UX improvements</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 08. Why It Matters -->
+        <div class="step" data-x="8400" data-y="0" data-rotate="105" data-z="-3000">
+            <div class="number">08</div>
+            <h2>Why It Matters</h2>
+            <div class="accent"></div>
+            <ul>
+                <li><strong>Digital Freedom</strong> — Control over technology</li>
+                <li><strong>Innovation</strong> — Faster development</li>
+                <li><strong>Education</strong> — Learning opportunities</li>
+                <li><strong>Sustainability</strong> — Long-term viability</li>
+            </ul>
+        </div>
+
+        <!-- 09. Future -->
+        <div class="step" data-x="9600" data-y="0" data-rotate="120" data-z="-3500">
+            <div class="number">09</div>
+            <h2>The Future is Open</h2>
+            <div class="accent"></div>
+            <p>Beyond software:</p>
+            <ul>
+                <li><strong>Open Hardware</strong> — Arduino, RISC-V</li>
+                <li><strong>Open Science</strong> — Research data</li>
+                <li><strong>Open Government</strong> — Transparency</li>
+                <li><strong>Open Education</strong> — Free learning</li>
+            </ul>
+        </div>
+
+        <!-- 10. Call to Action -->
+        <div id="call-to-action" class="step" data-x="10800" data-y="0" data-rotate="135" data-z="-4000">
+            <div class="number">10</div>
+            <h2>Get Started</h2>
+            <div class="accent"></div>
+            <ul style="text-align: center; list-style: none; padding: 0;">
+                <li>Explore GitHub</li>
+                <li>Try open source tools</li>
+                <li>Join a community</li>
+                <li>Contribute back</li>
+            </ul>
+            <p style="margin-top: 2rem;">Together, we build better software.</p>
+        </div>
+
+        <!-- Overview -->
+        <div id="overview" class="step" data-x="5400" data-y="-2000" data-z="0" data-scale="15">
+            <div class="overview-text">OPENSOURCE</div>
+        </div>
+
+    </div>
+
+    <div class="hint">
+        SPACE / ARROWS to navigate • ESC for overview
+    </div>
+
+    <script src="js/impress.js"></script>
+    <script>impress().init();</script>
+</body>
+</html>
