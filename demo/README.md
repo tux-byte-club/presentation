@@ -13,10 +13,10 @@ _visually_
 - how it started, how it is currently and the future
 - why it is important
 - who powers open source
+
 ### Examples as alternatives to pre-existing software
  End of 10
  Blue screen of death
-
 
 ### Types of Contributors
 
@@ -38,13 +38,14 @@ KDE season of code, Fedora, MIT fellowship, Hactoberfest _explore on your own_
 
 
 
-
-
 ### Who we are
 where we fall in this place
 ### Wiki Game
 ### Title Card/ End Card
 All slides are zoomed out
 QR codes for joining the discord server
+
+
+ 
 
 
