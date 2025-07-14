@@ -49,3 +49,62 @@ QR codes for joining the discord server
  
 
 
+
+
+
+<h2 style="font-size: 42px; margin-bottom: 40px; color: #333">
+          Let's Play a Game!
+        </h2>
+
+        <div
+          style="
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 50px;
+          "
+        >
+          <div style="text-align: left; width: 60%">
+            <div
+              style="
+                font-size: 36px;
+                font-weight: 600;
+                color: #333;
+                margin-bottom: 20px;
+              "
+            >
+              🌐 Wikipedia Game
+            </div>
+            <div
+              style="
+                font-size: 16px;
+                color: #777;
+                margin-bottom: 30px;
+                line-height: 1.6;
+              "
+            >
+              <strong>Rules:</strong><br />
+              • Navigate from one Wikipedia page to another<br />
+              • Use only the links within articles<br />
+              • Reach the target page in minimum clicks<br />
+              • No using the search bar or back button<br />
+            </div>
+            <div
+              style="
+                font-size: 18px;
+                color: #444;
+                font-weight: 600;
+                padding: 15px 25px;
+                background: #f8f9fa;
+                border-radius: 25px;
+                border: 1px solid #e9ecef;
+                text-align: center;
+                margin-bottom: 20px;
+              "
+            >
+              Ready to start? 🚀
+            </div>
+          </div>
+        </div>
