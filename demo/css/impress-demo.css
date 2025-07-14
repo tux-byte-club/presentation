@@ -380,7 +380,7 @@ a:focus {
 }
 
 #title .footnote {
-  font-size: 32px;
+  font-size: 20px !important;
 }
 
 /*
